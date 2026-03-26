@@ -83,3 +83,4 @@ Reference this file during sessions to navigate curriculum by `B#.C#.V#` address
 | Scaffolding new features | [prompts/library/scaffolding.md](./prompts/library/scaffolding.md) |
 | Debugging & diagnosis | [prompts/library/debugging.md](./prompts/library/debugging.md) |
 | Code review | [prompts/library/review.md](./prompts/library/review.md) |
+| Task decompose → validate → implement | [prompts/library/task-workflow.md](./prompts/library/task-workflow.md) |
