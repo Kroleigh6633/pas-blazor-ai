@@ -38,6 +38,14 @@ Reference this file during sessions to navigate curriculum by `B#.C#.V#` address
 | B1.C4.V2 | [Using Existing MCP Servers](./curriculum/book-1-ai-companion/chapter-04-mcp/verse-02-using-mcp-servers.md) | Configuration, built-in servers |
 | B1.C4.V3 | [Building a Custom MCP Server](./curriculum/book-1-ai-companion/chapter-04-mcp/verse-03-building-mcp-server.md) | Node/Python SDK, tools, resources |
 
+### Chapter 5: Working With Your AI Companion
+
+| Ref | Title | Key Takeaway |
+|-----|-------|-------------|
+| B1.C5.V1 | [KISS: Stopping the Spin](./curriculum/book-1-ai-companion/chapter-05-companion-in-practice/verse-01-kiss.md) | Recognize over-engineering; redirect early |
+| B1.C5.V2 | [The MCP Shell Is Just HTTP](./curriculum/book-1-ai-companion/chapter-05-companion-in-practice/verse-02-mcp-shell-is-http.md) | MCP tools call REST; the shell doesn't care what answers |
+| B1.C5.V3 | [Letting C# Do C# Things](./curriculum/book-1-ai-companion/chapter-05-companion-in-practice/verse-03-csharp-does-csharp.md) | Data access lives in C#/Kestrel; TypeScript stays thin |
+
 ---
 
 ## Book 2 — Blazor Development
